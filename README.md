@@ -133,3 +133,5 @@ The pre-compiled release APK for Android can be downloaded directly from the **[
 
 ## 📄 License
 This project is licensed under the [MIT License](LICENSE).
+
+XSC8ER
